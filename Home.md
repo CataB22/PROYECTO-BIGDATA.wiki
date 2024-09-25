@@ -19,14 +19,14 @@
 ![image](https://github.com/user-attachments/assets/6048779a-3d2e-446f-b7c7-4b3f350a67bc)
 
 # Iteraciones
-* Haga clic acá para ver las iteraciones de las tareas y sus estados.
+* [haga clic acá](https://github.com/users/CataB22/projects/1/views/1) para ver las iteraciones de las tareas y sus estados.
 
 # Rubrica de evaluación
 ![image](https://github.com/user-attachments/assets/ea0de2f1-6876-43cb-9c38-27ab92f1d9c4)
 
 # Entregables y Documentación de las Fases
-* Planning Phase
-* Execution Phase #1
-* Execution Phase #2
+* [Planning Phase](https://github.com/CataB22/PROYECTO-BIGDATA/wiki/Planning-Phase)
+* [Execution Phase #1]()
+* [Execution Phase #2]()
 
 

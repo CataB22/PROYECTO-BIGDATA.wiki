@@ -26,5 +26,5 @@
 
 # Entregables y Documentación de las Fases
 * [Fase de Planificacion](https://github.com/CataB22/PROYECTO-BIGDATA/wiki/Planning-Phase)
-* [Fase de Ejecucion](https://github.com/CataB22/PROYECTO-BIGDATA/wiki/Execution-Phase-%231)
+* [Fase de Ejecucion](https://github.com/CataB22/PROYECTO-BIGDATA/wiki/Execution-Phase)
 

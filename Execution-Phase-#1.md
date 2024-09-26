@@ -1,3 +1,3 @@
-# Documento WBS
+# Documento WBS (Dia 10)
 
-# Presentación del Prototipo
+# Presentación del Prototipo (Dia 10)

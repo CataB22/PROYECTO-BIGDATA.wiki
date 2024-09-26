@@ -25,8 +25,6 @@
 ![image](https://github.com/user-attachments/assets/ea0de2f1-6876-43cb-9c38-27ab92f1d9c4)
 
 # Entregables y Documentación de las Fases
-* [Planning Phase](https://github.com/CataB22/PROYECTO-BIGDATA/wiki/Planning-Phase)
-* [Execution Phase #1](https://github.com/CataB22/PROYECTO-BIGDATA/wiki/Execution-Phase-%231)
-* [Execution Phase #2](https://github.com/CataB22/PROYECTO-BIGDATA/wiki/Execution-Phase-%232)
-
+* [Fase de Planificacion](https://github.com/CataB22/PROYECTO-BIGDATA/wiki/Planning-Phase)
+* [Fase de Ejecucion](https://github.com/CataB22/PROYECTO-BIGDATA/wiki/Execution-Phase-%231)
 
